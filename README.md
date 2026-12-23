@@ -14,10 +14,6 @@
 
 [Watch the 8 second promo](assets/promo.mp4)
 
-![Synthetic Roast and Rescue sample report](assets/screenshot.png)
-
-*Synthetic sample with fictional profile data, not a capture from the app.*
-
 ---
 
 ## 📖 Overview
