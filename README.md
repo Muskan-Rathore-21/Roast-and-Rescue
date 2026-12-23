@@ -9,6 +9,15 @@
 [![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-v4-38bdf8?logo=tailwindcss)](https://tailwindcss.com/)
 [![Supabase](https://img.shields.io/badge/Database-Supabase%20%2B%20Firestore-3ecf8e?logo=supabase)](https://supabase.com/)
 
+
+## See it in 8 seconds
+
+[Watch the 8 second promo](assets/promo.mp4)
+
+![Synthetic Roast and Rescue sample report](assets/screenshot.png)
+
+*Synthetic sample with fictional profile data, not a capture from the app.*
+
 ---
 
 ## 📖 Overview
